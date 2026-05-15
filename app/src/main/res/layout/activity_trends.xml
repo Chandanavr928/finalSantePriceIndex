@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    android:padding="16dp">
+
+    <TextView
+        android:text="PRICE TRENDS"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFD700"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <TableRow
+            android:background="#FFD700"
+            android:padding="8dp">
+            <TextView
+                android:text="Item"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Yesterday"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Today"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Change"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+        </TableRow>
+
+        <TableRow android:padding="8dp">
+            <TextView
+                android:text="Onion"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Rs.24"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Rs.27"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="▲ 12.5%"
+                android:textColor="#FF0000"
+                android:padding="8dp"/>
+        </TableRow>
+
+        <TableRow android:padding="8dp">
+            <TextView
+                android:text="Tomato"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Rs.38"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Rs.33"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="▼ 13.2%"
+                android:textColor="#00FF00"
+                android:padding="8dp"/>
+        </TableRow>
+
+        <TableRow android:padding="8dp">
+            <TextView
+                android:text="Potato"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Rs.18"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="Rs.20"
+                android:textColor="#FFFFFF"
+                android:padding="8dp"/>
+            <TextView
+                android:text="▲ 11.1%"
+                android:textColor="#FF0000"
+                android:padding="8dp"/>
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
